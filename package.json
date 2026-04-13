@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "author": "Aleksejs Levenciks",
+  "author": "Mairis Nikiforovs",
   "license": "ISC",
   "scripts": {
     "user": "mocha 'tests/scenarios/user/crud.js' --reporter mochawesome --timeout 20000"
